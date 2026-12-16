@@ -10,20 +10,20 @@
   },
   "dependencies": {
     "gsap": "^3.15.0",
-    "next": "16.2.6",
-    "nodemailer": "^8.0.9",
-    "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "next": "16.5.2",
+    "nodemailer": "^10.6.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@netlify/plugin-nextjs": "^5.15.11",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
-    "@types/nodemailer": "^8.0.0",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "eslint": "^9",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "16.5.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
