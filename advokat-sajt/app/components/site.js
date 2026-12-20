@@ -13,6 +13,7 @@ export const NAV_LINKS = [
   { label: "Usluge", href: "#usluge" },
   { label: "Proces", href: "#proces" },
   { label: "Recenzije", href: "#recenzije" },
+  { label: "Pitanja", href: "#pitanja" },
   { label: "Kontakt", href: "#kontakt" },
 ];
 

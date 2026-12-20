@@ -25,7 +25,7 @@ export default function Hero() {
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({ delay: 0.25, defaults: { ease: "power3.out" } });
       tl.fromTo(q(".hero-eyebrow-line"), { scaleX: 0 }, { scaleX: 1, duration: 1.1, ease: "power3.inOut" })
-        .fromTo(q(".hero-eyebrow-text"), { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.9 }, "-=0.55")
+        .fromTo(q(".hero-eyebrow-text"), { opacity: 0.001, x: -14 }, { opacity: 1, x: 0, duration: 0.9 }, "-=0.55")
         // y: 0 poništava pomeraj iz CSS-a (translateY 110%), inače bi red ostao skriven ispod maske
         .fromTo(
           q(".hero-line > span"),
@@ -35,9 +35,9 @@ export default function Hero() {
         )
         // zlatni odsjaj pređe preko „sigurnost."
         .add(() => root.querySelector(".text-gold-shine")?.classList.add("shine"), "-=0.75")
-        .fromTo(q(".hero-sub"), { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 1 }, "-=0.85")
-        .fromTo(q(".hero-cta"), { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.12 }, "-=0.7")
-        .fromTo(q(".hero-info-item"), { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.12 }, "-=0.6");
+        .fromTo(q(".hero-sub"), { opacity: 0.001, y: 20 }, { opacity: 1, y: 0, duration: 1 }, "-=0.85")
+        .fromTo(q(".hero-cta"), { opacity: 0.001, y: 18 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.12 }, "-=0.7")
+        .fromTo(q(".hero-info-item"), { opacity: 0.001, y: 16 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.12 }, "-=0.6");
     }, root);
 
     return () => ctx.revert();
